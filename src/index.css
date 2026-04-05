@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg-base: #000000;
+  --bg-gradient: #000000;
+  --surface: rgba(28, 28, 28, 0.84);
+  --surface-strong: #1c1c1c;
+  --text-main: #f2f2f2;
+  --text-muted: rgba(242, 242, 242, 0.72);
+  --accent: #ff3b3b;
+  --accent-strong: #8a0000;
+  --accent-soft: rgba(255, 59, 59, 0.2);
+  --outline: rgba(242, 242, 242, 0.16);
+  --success: #0e9f6e;
+  --gold: #ffd700;
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --shadow-soft: 0 20px 46px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 28px 54px rgba(0, 0, 0, 0.58);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+@keyframes dice-roll {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  40% {
+    transform: rotate(130deg) scale(1.07);
+  }
+  70% {
+    transform: rotate(240deg) scale(0.98);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dice-roll {
+  animation: dice-roll 1.3s ease-in-out;
+}
+
+.fade-in {
+  animation: rise-in 0.5s ease-out;
+}
+
+.container-responsive {
+  width: min(1200px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .container-responsive {
+    width: min(1280px, 100% - 4rem);
+  }
+}
