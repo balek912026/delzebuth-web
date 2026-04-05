@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/delzebuth-web/static/css/main.58c1d6fb.css",
-    "main.js": "/delzebuth-web/static/js/main.f45c0947.js",
+    "main.js": "/delzebuth-web/static/js/main.c11f9940.js",
     "static/js/453.23f7ebae.chunk.js": "/delzebuth-web/static/js/453.23f7ebae.chunk.js",
     "index.html": "/delzebuth-web/index.html",
     "main.58c1d6fb.css.map": "/delzebuth-web/static/css/main.58c1d6fb.css.map",
-    "main.f45c0947.js.map": "/delzebuth-web/static/js/main.f45c0947.js.map",
+    "main.c11f9940.js.map": "/delzebuth-web/static/js/main.c11f9940.js.map",
     "453.23f7ebae.chunk.js.map": "/delzebuth-web/static/js/453.23f7ebae.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.58c1d6fb.css",
-    "static/js/main.f45c0947.js"
+    "static/js/main.c11f9940.js"
   ]
 }
