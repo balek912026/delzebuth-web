@@ -254,8 +254,8 @@ const GameBoard = ({ players: initialPlayers, onBackToSetup }) => {
     <div className="screen screen--board">
       <div className="container-responsive screen-layout">
         <header className="hero fade-in">
-          <img className="hero-logo hero-logo-horizontal" src="/assets/logo-horizontal.png" alt="Logo Delzebuth" />
-          <img className="hero-logo hero-logo-square" src="/assets/logo-square.png" alt="Logo Delzebuth" />
+          <img className="hero-logo hero-logo-horizontal" src={`${process.env.PUBLIC_URL}/assets/logo-horizontal.png`} alt="Logo Delzebuth" />
+          <img className="hero-logo hero-logo-square" src={`${process.env.PUBLIC_URL}/assets/logo-square.png`} alt="Logo Delzebuth" />
           <p className="hero-subtitle">Manche {round} - {activePlayers.length} joueur{activePlayers.length > 1 ? 's' : ''} en jeu</p>
           <div className="hero-actions">
             <div className="hero-meta">Tour actif</div>

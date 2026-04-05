@@ -64,8 +64,8 @@ const GameSetup = ({ onStartGame, initialPlayers = [] }) => {
     <div className="screen screen--setup">
       <div className="container-responsive screen-layout">
         <header className="hero fade-in">
-          <img className="hero-logo hero-logo-horizontal" src="/assets/logo-horizontal.png" alt="Logo Delzebuth" />
-          <img className="hero-logo hero-logo-square" src="/assets/logo-square.png" alt="Logo Delzebuth" />
+          <img className="hero-logo hero-logo-horizontal" src={`${process.env.PUBLIC_URL}/assets/logo-horizontal.png`} alt="Logo Delzebuth" />
+          <img className="hero-logo hero-logo-square" src={`${process.env.PUBLIC_URL}/assets/logo-square.png`} alt="Logo Delzebuth" />
           <p className="hero-subtitle">Une interface plus claire pour lancer la partie rapidement.</p>
           <div className="hero-meta">Configuration de la partie</div>
         </header>
