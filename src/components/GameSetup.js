@@ -53,8 +53,8 @@ const GameSetup = ({ onStartGame, initialPlayers = [] }) => {
   };
 
   const handleStartGame = () => {
-    if (players.length < 2) {
-      alert('Minimum 2 joueurs pour jouer!');
+    if (players.length < 3) {
+      alert('Minimum 3 joueurs pour jouer!');
       return;
     }
     onStartGame(players);
@@ -92,14 +92,14 @@ const GameSetup = ({ onStartGame, initialPlayers = [] }) => {
         <section className="panel stack-lg fade-in">
           <button
             onClick={handleStartGame}
-            disabled={players.length < 2}
+            disabled={players.length < 3}
             className="button button-primary"
           >
-            {players.length >= 2 ? 'Démarrer la partie' : 'En attente de joueurs'}
+            {players.length >= 3 ? 'Démarrer la partie' : 'En attente de joueurs'}
           </button>
 
-          {players.length < 2 && (
-            <p className="helper-text">Ajoute au moins 2 joueurs pour commencer.</p>
+          {players.length < 3 && (
+            <p className="helper-text">Ajoute au moins 3 joueurs pour commencer.</p>
           )}
         </section>
 

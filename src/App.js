@@ -31,7 +31,7 @@ const getInitialAppState = () => {
     const setupPlayers = Array.isArray(parsed.setupPlayers)
       ? parsed.setupPlayers.map(enrichPlayer)
       : [];
-    const gameState = parsed.gameState === 'playing' && setupPlayers.length >= 2
+    const gameState = parsed.gameState === 'playing' && setupPlayers.length >= 3
       ? 'playing'
       : 'setup';
 
